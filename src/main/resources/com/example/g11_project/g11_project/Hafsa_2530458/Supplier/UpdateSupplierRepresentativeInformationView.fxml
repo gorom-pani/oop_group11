@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="$CONTROLLER_NAME$"
-            prefHeight="400.0" prefWidth="600.0" >
 
+<AnchorPane prefHeight="510.0" prefWidth="726.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Supplier.UpdateSupplierRepresentativeInformationController">
+   <children>
+      <TextField fx:id="representativeNameField" layoutX="176.0" layoutY="35.0" />
+      <Text layoutX="60.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Representative Name" />
+      <TextArea fx:id="responsibilityArea" layoutX="216.0" layoutY="309.0" prefHeight="110.0" prefWidth="466.0" />
+      <TextField fx:id="designationField" layoutX="176.0" layoutY="75.0" />
+      <Text layoutX="60.0" layoutY="92.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Designation" />
+      <TextField fx:id="representativePhoneField" layoutX="176.0" layoutY="125.0" />
+      <Text layoutX="60.0" layoutY="142.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone" />
+      <TextField fx:id="representativeEmailField" layoutX="176.0" layoutY="175.0" />
+      <Text layoutX="60.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email" />
+      <Text layoutX="83.0" layoutY="369.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Responsibility" />
+      <Button layoutX="414.0" layoutY="27.0" mnemonicParsing="false" onAction="#updateSupplierButton" text="Update Supplier" />
+      <Button layoutX="414.0" layoutY="88.0" mnemonicParsing="false" onAction="#updateAddressButton" text="Update Address" />
+      <Button layoutX="414.0" layoutY="151.0" mnemonicParsing="false" onAction="#updateBusinessButton" text="Update Business Details" />
+      <Button layoutX="561.0" layoutY="48.0" mnemonicParsing="false" onAction="#updateRepresentativeButton" text="Update Representative" />
+      <Button layoutX="609.0" layoutY="124.0" mnemonicParsing="false" onAction="#backButton" text="Back" />
+   </children>
 </AnchorPane>

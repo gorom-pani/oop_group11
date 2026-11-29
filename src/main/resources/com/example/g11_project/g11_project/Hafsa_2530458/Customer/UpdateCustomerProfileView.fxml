@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="$CONTROLLER_NAME$"
-            prefHeight="400.0" prefWidth="600.0" >
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Customer.UpdateCustomerProfileController">
+   <children>
+      <TextField fx:id="customerIdField" layoutX="173.0" layoutY="45.0" />
+      <Text layoutX="43.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer ID" />
+      <TextField fx:id="customerNameField" layoutX="173.0" layoutY="91.0" />
+      <Text layoutX="43.0" layoutY="108.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Name" />
+      <TextField fx:id="phoneField" layoutX="173.0" layoutY="142.0" />
+      <Text layoutX="43.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone Number" />
+      <TextField fx:id="emailField" layoutX="173.0" layoutY="200.0" />
+      <Text layoutX="43.0" layoutY="217.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email" />
+      <TextField fx:id="addressArea" layoutX="173.0" layoutY="259.0" />
+      <Text layoutX="43.0" layoutY="276.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Address" />
+      <Button layoutX="401.0" layoutY="58.0" mnemonicParsing="false" onAction="#loadProfileButton" text="Load Profile" />
+      <Button layoutX="401.0" layoutY="112.0" mnemonicParsing="false" onAction="#updateProfileButton" text="Update Profile" />
+      <Button layoutX="394.0" layoutY="178.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
+      <Button layoutX="401.0" layoutY="246.0" mnemonicParsing="false" onAction="#backButton" text="Back" />
+   </children>
 </AnchorPane>
