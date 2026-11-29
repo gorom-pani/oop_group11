@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Supplier.UpdateProductAvailabilityInformationController">
+   <children>
+      <TextField fx:id="availableQuantityField" layoutX="159.0" layoutY="41.0" />
+      <Text layoutX="43.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Quantity" />
+      <TextField fx:id="minimumOrderField" layoutX="193.0" layoutY="91.0" />
+      <Text layoutX="43.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Minimum Order Quantity" />
+      <TextField fx:id="leadTimeField" layoutX="159.0" layoutY="146.0" />
+      <Text layoutX="54.0" layoutY="163.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Supply Lead Time" />
+      <ComboBox fx:id="productComboBox" layoutX="150.0" layoutY="200.0" prefWidth="150.0" promptText="Select Product" />
+      <ComboBox fx:id="availabilityComboBox" layoutX="150.0" layoutY="242.0" prefWidth="150.0" promptText="Availability Status" />
+      <DatePicker fx:id="restockingDatePicker" layoutX="380.0" layoutY="103.0" promptText="Expected Restocking Date" />
+   </children>
+</AnchorPane>

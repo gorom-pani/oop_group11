@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="578.0" prefWidth="782.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Supplier.UpdateSupplierInformationController">
+   <children>
+      <TextField fx:id="companyNameField" layoutX="187.0" layoutY="35.0" />
+      <Text layoutX="78.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Company Name" />
+      <TextField fx:id="contactPersonField" layoutX="187.0" layoutY="85.0" />
+      <Text layoutX="78.0" layoutY="102.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Contact Person" />
+      <TextField fx:id="phoneField" layoutX="187.0" layoutY="136.0" />
+      <Text layoutX="78.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone" />
+      <TextField fx:id="emailField" layoutX="187.0" layoutY="192.0" />
+      <Text layoutX="78.0" layoutY="209.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email" />
+      <ComboBox fx:id="businessTypeComboBox" layoutX="187.0" layoutY="264.0" prefWidth="150.0" promptText="Business Type" />
+   </children>
+</AnchorPane>
