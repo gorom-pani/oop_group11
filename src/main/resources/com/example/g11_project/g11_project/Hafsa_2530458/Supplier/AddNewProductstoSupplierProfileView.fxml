@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Supplier.AddNewProductstoSupplierProfileController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.g11_project.g11_project.hafsa_2530458.controller.Supplier.AddNewProductstoSupplierProfileController">
+   <children>
+      <TextField fx:id="productIdField" layoutX="182.0" layoutY="35.0" />
+      <Text layoutX="51.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Product ID" />
+      <TextField fx:id="productNameField" layoutX="182.0" layoutY="84.0" />
+      <Text layoutX="51.0" layoutY="101.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Product Name" />
+      <TextField fx:id="priceField" layoutX="182.0" layoutY="131.0" />
+      <Text layoutX="51.0" layoutY="148.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Price" />
+      <ComboBox fx:id="categoryComboBox" layoutX="182.0" layoutY="187.0" prefWidth="150.0" promptText="Category" />
+   </children>
 </AnchorPane>

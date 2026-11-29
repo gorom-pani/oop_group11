@@ -21,4 +21,12 @@ public class UpdateProductAvailabilityInformationController
 
     @javafx.fxml.FXML
     public void initialize() {
+        availabilityComboBox.getItems().addAll(true, false);
+        availabilityComboBox.setValue(true);
+        productComboBox.getItems().addAll(
+                "Ceramic Tiles",
+                "Ceramic Bricks",
+                "Clay Products",
+                "Glazed Tiles"
+        );
     }}
